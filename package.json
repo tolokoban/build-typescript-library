@@ -1,5 +1,5 @@
 {
-    "name": "@tolokoban/build-typescript-library",
+    "name": "tolokoban.build-typescript-library",
     "version": "0.12.2",
     "private": false,
     "description": "Help create ESM libraries by taking care of extensions in relative imports and extra modules (css, jpg, ...).",
@@ -35,5 +35,8 @@
         "oxfmt": "^0.82.0",
         "oxlint": "^1.97.0",
         "typescript": "^7.0.2"
+    },
+    "publishConfig": {
+        "registry": "https://npm.tolokoban.org/"
     }
 }
